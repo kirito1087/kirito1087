@@ -1,21 +1,21 @@
 ### Nikunj Sachdeva
 
-B.Tech CSE (AI) student at Vedam School of Technology. I build things that run in a browser with nothing to install: computer-vision apps, small APIs, and the odd 3D experiment.
+Second-year B.Tech CSE (AI) student in Pune. I build AI agents in Python and browser apps in JavaScript, and I care about the parts that are easy to get wrong: an answer that cites its source, a guard that blocks a bad instruction, a page that works without an install.
 
-**Building now**
+**Languages and tools**
 
-- **Bolke Debug** - a voice-first AI coding tutor. You explain your approach out loud, a Gemini-powered tutor critiques the reasoning, and only then does the code editor unlock. [Repo](https://github.com/Krishnapandey-07/bolke-debug)
-- **Hand Tracker** - real-time hand tracking driving a neon drawing canvas and two 3D scenes. [Live](https://handtracker1087.netlify.app/)
+Python · JavaScript · TypeScript · SQL · HTML/CSS
+LangGraph · MCP · FastAPI · pytest · Node.js / Express · PostgreSQL · MongoDB
+MediaPipe · scikit-learn · OpenCV · Three.js · WebRTC · Git / GitHub Actions
 
-**Selected work**
+**Projects**
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Hand Tracker](https://github.com/kirito1087/hand-tracker) | Draw, move, rotate and scale strokes with hand gestures | MediaPipe, Three.js |
-| [Facial Emotion Recognition](https://github.com/kirito1087/facial-emotion-recognition) | Seven emotions from a live webcam, fully client-side | TensorFlow.js, face-api.js |
-| [Sign Language Translator](https://github.com/kirito1087/sign_language_translator) | ASL alphabet recognition from hand landmarks | Python, MediaPipe, scikit-learn |
-| [User & Order API](https://github.com/kirito1087/backend-classes/tree/main/Machine-round) | Nine endpoints, JWT auth, admin role checks | Node.js, Express, MongoDB |
+- **[Northwind helpdesk agent](https://github.com/kirito1087/northwind-helpdesk-agent)** - answers HR and IT questions from seven policy documents with a citation on every claim, looks up your own records and raises tickets through an MCP server on Postgres, and blocks prompt injection before the model sees it. Python, LangGraph, FastAPI.
+- **[Sign language translator](https://github.com/kirito1087/sign_language_translator)** - webcam ASL alphabet recognition: MediaPipe hand landmarks into a scikit-learn SVM, with the prepare, train and detect scripts. Python, OpenCV.
+- **[Hand tracker](https://github.com/kirito1087/hand-tracker)** - draw, move, rotate and scale neon strokes with hand gestures, plus two 3D scenes, all in the browser. JavaScript, MediaPipe, Three.js. [Live demo](https://handtracker1087.netlify.app/)
+- **[Facial emotion recognition](https://github.com/kirito1087/facial-emotion-recognition)** - seven emotions from a live webcam, running client-side with no server. JavaScript, face-api.js. [Live demo](https://facial-emotion-recognition10.netlify.app/)
+- **[User and order API](https://github.com/kirito1087/backend-classes/tree/main/Machine-round)** - nine endpoints with JWT auth, hashed passwords and an admin role. Node.js, Express, MongoDB.
 
 **Elsewhere**
 
-[Portfolio](https://nikunj-portfolio10.netlify.app/) - [LinkedIn](https://www.linkedin.com/in/nikunj-sachdeva/) - [Email](mailto:nikunj.sachdeva10@gmail.com)
+[Portfolio](https://nikunj-portfolio10.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/nikunj-sachdeva/) · [Email](mailto:nikunj.sachdeva10@gmail.com)
