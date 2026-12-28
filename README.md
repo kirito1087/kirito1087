@@ -4,8 +4,8 @@ Second-year B.Tech CSE (AI) student in Pune. I build AI agents in Python and bro
 
 **Languages and tools**
 
-Java · Python · JavaScript · TypeScript · SQL · HTML/CSS
-LangGraph · MCP · FastAPI · pytest · Node.js / Express · PostgreSQL · MongoDB
+Java · Python · JavaScript · TypeScript · SQL · HTML/CSS  
+LangGraph · MCP · FastAPI · pytest · Node.js / Express · PostgreSQL · MongoDB  
 MediaPipe · scikit-learn · OpenCV · Three.js · WebRTC · Git / GitHub Actions
 
 **Projects**
