@@ -18,7 +18,7 @@ MediaPipe · scikit-learn · OpenCV · Three.js · WebRTC · Git / GitHub Action
 
 **Open source**
 
-- Two documentation fixes merged upstream in LangChain's docs repo ([langchain-ai/docs](https://github.com/langchain-ai/docs)): the store search page now documents its `score` field ([#9211](https://github.com/langchain-ai/docs/pull/9211)), and the interrupts page notes that resuming an interrupted graph needs a durable checkpoint ([#9215](https://github.com/langchain-ai/docs/pull/9215)).
+- One code fix and two documentation fixes merged upstream. In [httpx-ws](https://github.com/frankie567/httpx-ws), the ASGI transport is now closed when a WebSocket handshake fails or is cancelled, so the client no longer hangs ([#178](https://github.com/frankie567/httpx-ws/pull/178)). In LangChain's [docs repo](https://github.com/langchain-ai/docs), the store search page documents its `score` field ([#9211](https://github.com/langchain-ai/docs/pull/9211)) and the interrupts page notes that resuming an interrupted graph needs a durable checkpoint ([#9215](https://github.com/langchain-ai/docs/pull/9215)).
 
 **Elsewhere**
 
